@@ -1,0 +1,12 @@
+Source: ros-jazzy-connection-inspector
+Section: misc
+Priority: optional
+Maintainer: "Chittaranjan Swaminathan" <chittaranjan@dynorobotics.se>
+Build-Depends: debhelper (>= 9.0.0), libgl1-mesa-dev, libglfw3-dev, libglu1-mesa-dev, ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-gtest <!nocheck>, ros-jazzy-ament-index-cpp, ros-jazzy-rclcpp, ros-jazzy-ros-workspace
+Homepage: https://index.ros.org/p/connection_inspector/#jazzy
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-connection-inspector
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libgl1-mesa-dev, libglfw3-dev, libglu1-mesa-dev, ros-jazzy-ament-index-cpp, ros-jazzy-rclcpp, ros-jazzy-rclpy, ros-jazzy-ros2launch, ros-jazzy-std-msgs, ros-jazzy-ros-workspace
+Description: Lightweight C++ GUI to inspect a ROS 2 node's live connections and diagnose broken topic links (QoS incompatibility, type mismatch, dead links).
