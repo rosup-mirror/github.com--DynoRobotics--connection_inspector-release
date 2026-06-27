@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>connection_inspector</name>
+  <version>1.0.1</version>
+  <description>
+    Lightweight C++ GUI to inspect a ROS 2 node's live connections and diagnose
+    broken topic links (QoS incompatibility, type mismatch, dead links).
+  </description>
+  <maintainer email="chittaranjan@dynorobotics.se">Chittaranjan Swaminathan</maintainer>
+  <license>GPL-3.0-only</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+
+  <!-- GUI (M2): package-share lookup for the optional font, plus system
+       GLFW/OpenGL. Dear ImGui is vendored under third_party/imgui (no rosdep key). -->
+  <depend>ament_index_cpp</depend>
+  <depend>libglfw3-dev</depend>
+  <depend>opengl</depend>
+
+  <!-- Demo graph (demo/) for exercising the GUI: rclpy nodes + a launch file. -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
